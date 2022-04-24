@@ -8,3 +8,6 @@ Este patrón nos permite proporcionar un subrogado intermediario de un objeto pa
 
 # Observer
 Este patrón tiene como principal ventaja la disminución de uso de recursos computacionales, mediante la independencia entre un objeto del tipo Publisher y los objetos Suscribers. Esta disminución es lograda gracias a la limitación de las solicitudes de actualización que son solicitadas por los Suscribers. Para el proyecto, nos permitiría contar con una mayor independencia entre nuestros módulos (usuarios y proyectos) permitiendo que si algún proyecto sufre alguna actualización es alguno de sus apartados, estos puedan verse reflejados de forma correcta y no afecten la integridad de las acciones de los otros usuarios que se encuentren interactuando con dicho proyecto. 
+
+# State
+Este patrón tiene como principal ventaja la creación de estados basados en diferentes escenarios, con el objetivo de cubrir todos los posibles escenarios que puedan suceder. Se enfoca principalmente en los estados, haciendo a un lado el cómo llegó a ese estado, ya que las transiciones entre eventos son de suma importancia y por ello se intenta cubrir la mayor cantidad de posibles escenarios que puedan ocurrir dentro del sistema.
