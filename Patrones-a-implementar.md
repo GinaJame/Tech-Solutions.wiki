@@ -11,3 +11,6 @@ Este patrón tiene como principal ventaja la disminución de uso de recursos com
 
 # State
 Este patrón tiene como principal ventaja la creación de estados basados en diferentes escenarios, con el objetivo de cubrir todos los posibles escenarios que puedan suceder. Se enfoca principalmente en los estados, haciendo a un lado el cómo llegó a ese estado, ya que las transiciones entre eventos son de suma importancia y por ello se intenta cubrir la mayor cantidad de posibles escenarios que puedan ocurrir dentro del sistema.
+
+# Adapter
+Adapter es reconocible por un constructor que toma una instancia de distinto tipo de clase abstracta/interfaz. Cuando el adaptador recibe una llamada a uno de sus métodos, convierte los parámetros al formato adecuado y después dirige la llamada a uno o varios métodos del objeto envuelto. Se utiliza muy a menudo en sistemas basados en algún código heredado (legacy). En estos casos, los adaptadores crean código heredado con clases modernas.
